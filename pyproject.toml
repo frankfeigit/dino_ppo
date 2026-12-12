@@ -1,0 +1,13 @@
+[project]
+name = "dino-ppo"
+version = "0.1.0"
+description = "PPO agent for the Chrome T-Rex game (chrome://dino)"
+requires-python = ">=3.12"
+dependencies = [
+    "gymnasium>=1.4.0",
+    "playwright>=1.66.0",
+    "stable-baselines3>=2.9.2",
+    "tensorboard>=2.22.0",
+    "torch>=2.15.0",
+]
+

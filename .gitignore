@@ -1,0 +1,11 @@
+.venv/
+*.log
+__pycache__/
+# training output stays local, except the recommended model of each kind
+runs/*
+!runs/keyboard_pixels/
+runs/keyboard_pixels/*
+!runs/keyboard_pixels/final_model.zip
+!runs/touch_pixels/
+runs/touch_pixels/*
+!runs/touch_pixels/best_model.zip
